@@ -7,6 +7,6 @@ Height is usually expressed with prime (′) and double prime (″) marks as out
 
 In the Retirement function implementation, we came to the conclusion that because no limit was stated, the percentage saved can be anything form 0 to 100%. Although 0 is considered a valid input, this just means that nothing ever gets saved towards retirement and therefore the savings goal will never be met. The calculation for retirement is found by assuming the employer **always** contributes 35% of whatever the user is saving per year, meaning 35% of Annual Salary * Percentage saved. Since this is dealing with money, the results and input are rounded to 2 digits when applicable.
 
-## Shortest Distance
+### Shortest Distance
 
-Although the assignment states to not use any other third party library functions when calculating the distance between 2 points, after asking Dr. Williams, we have been given permission to use the **round** function in the Math library. The main concern about not using third party libraries was because Dr. Williams didn't want students to use a **distance** function.
+Although the assignment states to not use any other third party library functions when calculating the distance between 2 points, after asking Dr. Williams, we have been given permission to use the **round** function in the Math library. The main concern about not using third party libraries was because Dr. Williams didn't want students to use a **distance** function. As a result, we decided to use the rounding function to deal with the floating point errors that will occur when dealing with numbers not perfectly representable in computers. 
