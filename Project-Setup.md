@@ -25,8 +25,8 @@ Due to the language and framework of choice, our project can only be run on a **
 9) Once you are inside the folder / directory that you want the project to be saved, you'll need to clone our repository containing all our code using the command `git clone https://github.com/ffore/Asmt1_Java.git`. This will clone our repository to the current directory. Afterwards, make sure you also run `git pull origin master` to get the latest changes to the project
 10) Now that we have cloned our repository, Open up IntelliJ.
     - On the right-hand side, you'll have 4 different options. Select **Import Project**, which will open a file explorer
-    - Navigate to the folder you cloned the GitHub Repository, select the folder named `Asmt1_Java`, and then click **Import**
-    - Back in IntelliJ, click next when prompted. There will be a warning that the chosen folder is not empty, and that is ok. You can overwrite it. 
+    - Navigate to the folder you cloned the GitHub Repository, select the folder named `Asmt1_Java`, and then click **OK**
+    - Back in IntelliJ, click next 2 times. There will be a warning that the chosen folder is not empty, and that is ok. You can overwrite it. 
     - Click Next 3 more times. You will be prompted again to overwrite another file. Choose the Reuse option.
     - You'll now be prompted to choose your Java JDK, which we downloaded earlier. On the left-hand side, there should be a folder with the number 12. Left click that folder and hit next.
     - Press Finish
