@@ -10,3 +10,7 @@ However, there are some drawbacks that I've found while working on this assignme
 
 
 ### Daniel Geleroff
+
+Throughout the assignment I kept reflecting as to how my usual development process is. I normally write code with many console logs, and verify the output visually. Then once it’s up to my standards, I comment out the console logs and continue. There is no way for me to know if my new changes affect my old “tested” code. I usually add code, test the new functionality, and then go back and test the old functionality I had previously verified. This was always a tedious and daunting process for me. I knew of test driven development but thought the process would just add more work on my end, since I’d have to write code and then also write tests.
+
+I was motivated to take this class to force myself to use the TDD methodology. I noticed how much less stressful the development process was throughout this assignment. Adding new changes was a lot easier when I would see precisely which new changes would break specific old pieces of code. Writing tests added to my confidence and breaking down the program into smaller units made the process at first seem longer, but still easier to conceptualize. Despite the initial drawbacks of putting in more time to set up the environment for testing and getting used to writing unit tests,  I think TDD is very useful in aiding the development process. I’m interested in how to apply this testing to a web application, specifically the front end that is integrated with a front end framework.
