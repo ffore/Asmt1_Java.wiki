@@ -1,5 +1,9 @@
 ## Important Decisions We Made
 
+### Main Menu
+
+This class is mostly for us to have one central location to run the application. As a result, MainMenu calls the 4 function instances to start their portion of functionality based on what the user selected as their option. It also has the lowest coverage out of all the files because it deals the most with printing information to the Command Line and because it has some functions that simply delegate to the other Java classes, which are more fully tested.
+
 ### Body Mass Index
 Height is usually expressed with prime (′) and double prime (″) marks as outlined [here](https://www.chicagomanualofstyle.org/book/ed17/part2/ch10/psec066.html) but since these are not easily accessible on a standard keyboard, we opted to use quote (') and double quote (") keys to express inches and feet respectively.
 
