@@ -101,38 +101,38 @@ The above test naming convention was influenced by [popular JUnit conventions](h
 
 ## Screenshots
 ### All Tests
-![All tests passing](/pics/all_tests_green.png)
+![All tests passing](https://github.com/ffore/Asmt1_Java/blob/master/pics/all_tests_green.png)
 
 ### Body Mass Index Tests
-<img src="/pics/bmi%20test.png" width="300">
+<img src="https://github.com/ffore/Asmt1_Java/blob/master/pics/bmi%20test.png" width="300">
 
 ### main.java.Retirement Tests
-<img src="/pics/retirement%20test.png" width="300">
+<img src="https://github.com/ffore/Asmt1_Java/blob/master/pics/retirement%20test.png" width="300">
 
 ### Shortest Distance Tests
-<img src="/pics/distance%20test.png" width="300">
+<img src="https://github.com/ffore/Asmt1_Java/blob/master/pics/distance%20test.png" width="300">
 
 ### Tip Splitter Tests
-<img src="/pics/tip%20splitter%20test.png" width="300">
+<img src="https://github.com/ffore/Asmt1_Java/blob/master/pics/tip%20splitter%20test.png" width="300">
 
 ### Main Menu Tests
-<img src="/pics/main%20menu%20test.png" width="300">
+<img src="https://github.com/ffore/Asmt1_Java/blob/master/pics/main%20menu%20test.png" width="300">
 
 ### Input Validation Class Tests
-<img src="/pics/input%20validation%20test.png" width="300">
+<img src="https://github.com/ffore/Asmt1_Java/blob/master/pics/input%20validation%20test.png" width="300">
 
 ### Code Coverage Tests
-<img src="/pics/coverage%20test.png" width="300">
+<img src="https://github.com/ffore/Asmt1_Java/blob/master/pics/coverage%20test.png" width="300">
 
 ## Screencasts
 ### All Functions
-![all functions](/pics/main.gif)
+![all functions](https://github.com/ffore/Asmt1_Java/blob/master/pics/main.gif)
 
 ### RGR Example 1
-![rgr example 1](/pics/RGR_Example_1.gif)
+![rgr example 1](https://github.com/ffore/Asmt1_Java/blob/master/pics/RGR_Example_1.gif)
 
 ### RGR Example 2
-![rgr example 2](/pics/tdd.gif)
+![rgr example 2](https://github.com/ffore/Asmt1_Java/blob/master/pics/tdd.gif)
 
 ## Our Experience
 ### Describe your unit testing & TDD experience. What do you think of unit testing & TDD? Do you think it's useful for a real project? Discuss the Benefits & Drawbacks to TDD
