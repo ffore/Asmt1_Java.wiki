@@ -10,3 +10,5 @@ Welcome to the Home Wiki page of our assignment. We were concerned about the doc
 
 All of the above points have been put into Wiki pages just in case.
 
+For PPA#2, we've updated most of the Wiki pages (and of course the README) to contain the new information added. However, we did not want to simply remove the existing documentation. We've moved the old README to its own Wiki Page, in case it needs to be referenced in the future.
+
