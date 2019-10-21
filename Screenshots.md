@@ -1,3 +1,5 @@
+There are no screenshot requirements for PPA2, so the following images are only for PPA1. As of turning in PPA2, we have 224 tests, all of which pass. We have 1 Build Phase on Jenkins and 3 Test Phases (Unit Testing, Mock Testing, and HTTP Request Testing).
+
 ### All Tests
 ![All tests passing](https://github.com/ffore/Asmt1_Java/blob/master/pics/all_tests_green.png)
 
